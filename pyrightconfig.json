@@ -1,0 +1,16 @@
+{
+  "include": ["src"],
+  "exclude": ["**/__pycache__", ".venv", "venv", "data", "exports"],
+  "pythonVersion": "3.11",
+  "typeCheckingMode": "strict",
+  "reportMissingImports": "error",
+  "reportMissingTypeStubs": "warning",
+  "reportUnknownArgumentType": "error",
+  "reportUnknownMemberType": "error",
+  "reportUnknownVariableType": "error",
+  "reportUnknownParameterType": "error",
+  "reportAny": "warning",
+  "reportExplicitAny": "warning",
+  "reportImplicitOverride": "error",
+  "reportUnnecessaryTypeIgnoreComment": "error"
+}

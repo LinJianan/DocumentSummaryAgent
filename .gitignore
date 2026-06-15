@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+config/config.toml
+data/
+exports/
+
+.pyright/
+.pytest_cache/
